@@ -1,0 +1,9 @@
+db.json
+.vscode/*
+.zed/*
+tmp/main
+*.log
+.DS_Store
+**/.env*
+
+!**/.gitkeep
